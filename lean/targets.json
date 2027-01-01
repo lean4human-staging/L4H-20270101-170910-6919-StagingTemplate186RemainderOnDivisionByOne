@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "58455bf7bae9b11abe6c3299d6a79276f988f91bcee790cfadfda0d553ecef57",
-      "source": {
-        "revision": "d6afc4492020494471a07d18808eb7733a0048f4",
-        "path": "README.md",
-        "sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291",
-        "authors": [
-          "Leonardo de Moura"
-        ],
-        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_one, lines 232 through 238",
-        "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim."
-      },
       "reading": {
         "en": {
           "statement": "The remainder of every natural number upon division by one is zero.",
@@ -35,7 +23,43 @@
           "title": "预发布模板 186 验收样例 自然数除以一的余数",
           "value": "用已知的等式核实隔离的工作树保留原命题，且能提交类型正确的证明。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero has remainder zero just as every positive input does. The fixed divisor is nonzero.",
+        "correspondence": {
+          "conclusion": "The remainder is exactly zero for every input.",
+          "correspondence": "The parameter x in Nat.mod_one is universally quantified, with the same remainder operation and constants.",
+          "definitions": "Use the natural number remainder with divisor one.",
+          "hypotheses": "The natural number input is unrestricted.",
+          "reviewer": "site-review-FN-4oJtYtLczux4cPbrCq7hD7b7I8HUGg8ZtrtUNwSI",
+          "scope": "The one named theorem covers the entire staging sample.",
+          "source_statement": "The remainder of every natural number upon division by one is zero."
+        },
+        "dependencies": "The frozen module imports Mathlib and uses only the standard Nat remainder and equality.",
+        "domains": "The single input ranges over Nat, including zero.",
+        "evidence": {
+          "audit_sha256": "ffb35d1e76c8587110b087c1592dad5d73af994ac91b4c165fecdcb565f8a547",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c9b301e6e06573e062c57fd212a5ab76c19380c07ed7969917589b9bc9d7451e"
+        },
+        "nonvacuity": "The inputs zero and one both inhabit Nat and there is no premise to discharge.",
+        "preparer": "site-publication-d6afc4492020494471a07d18808eb7733a0048f4",
+        "reviewer": "site-review-FN-4oJtYtLczux4cPbrCq7hD7b7I8HUGg8ZtrtUNwSI",
+        "source_sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291",
+        "target_digest": "58455bf7bae9b11abe6c3299d6a79276f988f91bcee790cfadfda0d553ecef57"
+      },
+      "source": {
+        "authors": [
+          "Leonardo de Moura"
+        ],
+        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_one, lines 232 through 238",
+        "path": "README.md",
+        "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim.",
+        "revision": "d6afc4492020494471a07d18808eb7733a0048f4",
+        "sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291"
+      },
+      "state": "ready",
+      "target_digest": "58455bf7bae9b11abe6c3299d6a79276f988f91bcee790cfadfda0d553ecef57"
     }
   }
 }
