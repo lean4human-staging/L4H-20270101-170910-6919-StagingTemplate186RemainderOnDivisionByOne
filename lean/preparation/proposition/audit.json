@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is included. Both zero and one leave remainder zero on division by one.",
+      "clause": "remainder",
+      "conclusion": "The required value is the natural number zero, not an unspecified bound on the remainder.",
+      "definitions": "The remainder operator on Nat is the built-in operation used in Nat.mod_one.",
+      "dependencies": "The standard Nat operators are available through Mathlib, with no custom axioms or definitions.",
+      "hypotheses": "No assumption is added or removed. The divisor is the numeral one in both statements.",
+      "nonvacuity": "The statement applies in particular to zero and one without any conditional hypotheses.",
+      "quantifiers": "The single universal binder ranges over all natural numbers just as in the original theorem.",
+      "scope_and_credit": "The full result is already in the Lean core source credited to Leonardo de Moura. The submission tests the staging workflow and makes no discovery claim.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c9b301e6e06573e062c57fd212a5ab76c19380c07ed7969917589b9bc9d7451e",
+  "repository": "lean4human-staging/L4H-20270101-170910-6919-StagingTemplate186RemainderOnDivisionByOne",
+  "reviewer_operation": "site-review-FN-4oJtYtLczux4cPbrCq7hD7b7I8HUGg8ZtrtUNwSI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The statement on line 232 of the fixed Lean source introduces one arbitrary natural number x and concludes x % 1 = 0. The entire proposition under review quantifies this same variable with no extra premise. Neither translation changes the divisor, domain or required value. The cited source contains the proof.",
+  "source_digest": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291",
+  "target_id": "proposition"
+}
