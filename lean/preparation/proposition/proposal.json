@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The remainder of every natural number upon division by one is zero.",
+      "id": "remainder",
+      "lean_fragment": "∀ x : Nat, x % 1 = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-d6afc4492020494471a07d18808eb7733a0048f4",
+  "reading": {
+    "en": {
+      "contribution": "Staging acceptance of the official template and a fork submitting a proof of a known statement.",
+      "credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim.",
+      "motivation": "A known result lets contributors check that an isolated fork preserves the frozen statement and accepts a correctly typed proof.",
+      "statement": "The remainder of every natural number upon division by one is zero.",
+      "title": "Staging template 186 verification of the remainder on division by one"
+    },
+    "zh": {
+      "contribution": "用已有结果验收预发布模板及 fork 证明投稿。",
+      "credit": "Lean 核心库源文件署名 Leonardo de Moura，收录了该命题和证明。",
+      "motivation": "用已知的等式核实隔离的工作树保留原命题，且能提交类型正确的证明。",
+      "statement": "每个自然数除以一的余数都是零。",
+      "title": "预发布模板 186 验收样例 自然数除以一的余数"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20270101-170910-6919-StagingTemplate186RemainderOnDivisionByOne",
+  "review_scope": {
+    "boundary_cases": "Zero has remainder zero just as every positive input does. The fixed divisor is nonzero.",
+    "correspondence": {
+      "conclusion": "The remainder is exactly zero for every input.",
+      "correspondence": "The parameter x in Nat.mod_one is universally quantified, with the same remainder operation and constants.",
+      "definitions": "Use the natural number remainder with divisor one.",
+      "hypotheses": "The natural number input is unrestricted.",
+      "reviewer": "site-review-FN-4oJtYtLczux4cPbrCq7hD7b7I8HUGg8ZtrtUNwSI",
+      "scope": "The one named theorem covers the entire staging sample.",
+      "source_statement": "The remainder of every natural number upon division by one is zero."
+    },
+    "dependencies": "The frozen module imports Mathlib and uses only the standard Nat remainder and equality.",
+    "domains": "The single input ranges over Nat, including zero.",
+    "nonvacuity": "The inputs zero and one both inhabit Nat and there is no premise to discharge.",
+    "preparer": "site-publication-d6afc4492020494471a07d18808eb7733a0048f4",
+    "reviewer": "site-review-FN-4oJtYtLczux4cPbrCq7hD7b7I8HUGg8ZtrtUNwSI",
+    "source_sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291",
+    "target_digest": "58455bf7bae9b11abe6c3299d6a79276f988f91bcee790cfadfda0d553ecef57"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Leonardo de Moura"
+    ],
+    "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_one, lines 232 through 238",
+    "path": "README.md",
+    "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim.",
+    "revision": "d6afc4492020494471a07d18808eb7733a0048f4",
+    "sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291"
+  },
+  "source_digest": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291",
+  "sources": {
+    "README.md": {
+      "sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ x : Nat, x % 1 = 0\n)\n",
+    "state": "preparing",
+    "target_digest": "58455bf7bae9b11abe6c3299d6a79276f988f91bcee790cfadfda0d553ecef57"
+  },
+  "target_id": "proposition"
+}
