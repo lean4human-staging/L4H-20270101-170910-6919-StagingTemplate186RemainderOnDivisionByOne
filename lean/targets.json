@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20270101-170910-6919-StagingTemplate186RemainderOnDivisionByOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "58455bf7bae9b11abe6c3299d6a79276f988f91bcee790cfadfda0d553ecef57",
+      "source": {
+        "revision": "d6afc4492020494471a07d18808eb7733a0048f4",
+        "path": "README.md",
+        "sha256": "bfc65d75cb1bbeae1b262b1980f6249b471a7019b466252c92e1fd65bbccf291",
+        "authors": [
+          "Leonardo de Moura"
+        ],
+        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_one, lines 232 through 238",
+        "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim."
+      },
+      "reading": {
+        "en": {
+          "statement": "The remainder of every natural number upon division by one is zero.",
+          "title": "Staging template 186 verification of the remainder on division by one",
+          "value": "A known result lets contributors check that an isolated fork preserves the frozen statement and accepts a correctly typed proof."
+        },
+        "zh": {
+          "statement": "每个自然数除以一的余数都是零。",
+          "title": "预发布模板 186 验收样例 自然数除以一的余数",
+          "value": "用已知的等式核实隔离的工作树保留原命题，且能提交类型正确的证明。"
+        }
+      }
+    }
+  }
 }
